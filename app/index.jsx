@@ -12,6 +12,7 @@ import bg from "../assets/bg.png";
 import NewButton from "../components/NewButton";
 import { useRouter } from "expo-router";
 import { useFonts } from "expo-font";
+import { RFValue } from "react-native-responsive-fontsize";
 
 export default function Index() {
   const [fontsLoaded] = useFonts({
@@ -91,16 +92,16 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    paddingHorizontal: 20,
-    paddingTop: 50,
-    marginBottom: 20,
+    paddingHorizontal: RFValue(10),
+    paddingTop: RFValue(40),
+    marginBottom: RFValue(10),
   },
   progressContainer: {
     flex: 1,
-    height: 6,
+    height: RFValue(6),
     backgroundColor: "rgba(255,255,255,0.2)",
-    borderRadius: 3,
-    marginHorizontal: 80,
+    borderRadius: RFValue(3),
+    marginHorizontal: RFValue(80),
     overflow: "hidden",
   },
   progressFill: {
@@ -109,30 +110,30 @@ const styles = StyleSheet.create({
   },
   skipText: {
     color: "white",
-    fontSize: 16,
+    fontSize: RFValue(12),
     fontFamily:"MyFontRegular"
   },
   overlay: {
     flex: 1,
-    padding: 20,
+    padding: RFValue(16),
     justifyContent: "flex-start",
   },
   text: {
     color: "#9E96AB",
-    fontSize: 18,
-    marginBottom: 4,
+    fontSize: RFValue(16),
+    marginBottom: RFValue(4),
     fontFamily: "MyFontRegular",
   },
   subText: {
     color: "#9E96AB",
-    fontSize: 18,
-    marginBottom: 30,
-    lineHeight: 20,
+    fontSize: RFValue(16),
+    marginBottom: RFValue(30),
+    lineHeight: RFValue(20),
     fontFamily: "MyFontRegular",
   },
   nameText: {
     color: "white",
-    fontSize: 18,
+    fontSize: RFValue(16),
     fontWeight: "bold",
     fontFamily: "MyFontRegular",
   },
@@ -140,17 +141,17 @@ const styles = StyleSheet.create({
     color: "#B378F9",
     fontSize: 18,
     fontWeight: "600",
-    marginBottom: 8,
+    marginBottom: RFValue(8),
     fontFamily: "MyFontRegular",
   },
   genderSelection: {
-    gap: 12,
+    gap: RFValue(12),
   },
   gender: {
     backgroundColor: "#1E1233",
-    paddingVertical: 24,
-    paddingHorizontal: 26,
-    borderRadius: 10,
+    paddingVertical: RFValue(20),
+    paddingHorizontal: RFValue(24),
+    borderRadius: RFValue(10),
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
@@ -162,7 +163,7 @@ const styles = StyleSheet.create({
   },
   genderText: {
     color: "white",
-    fontSize: 18,
+    fontSize: RFValue(14),
     fontFamily: "MyFontRegular",
   },
 });

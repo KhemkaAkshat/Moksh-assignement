@@ -1,5 +1,6 @@
 import { Text, View, StyleSheet, TouchableOpacity } from "react-native";
 import React from "react";
+import { RFValue } from "react-native-responsive-fontsize";
 
 function NewButton({ text, onPress }) {
   return (
@@ -12,14 +13,14 @@ function NewButton({ text, onPress }) {
 const styles = StyleSheet.create({
   button: {
     backgroundColor: "#7535C0",
-    paddingVertical: 18,
-    borderRadius: 10,
-    margin: 20,
-    marginBottom:50
+    paddingVertical: RFValue(18),
+    borderRadius: RFValue(10),
+    margin: RFValue(20),
+    marginBottom:RFValue(40)
   },
   buttonText: {
     color: "white",
-    fontSize: 16,
+    fontSize: RFValue(14),
     textAlign: "center",
     fontWeight: "600",
   },
